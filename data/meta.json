@@ -1,17 +1,17 @@
 {
-  "totalIncidents": 1832,
+  "totalIncidents": 1844,
   "dateRange": {
     "min": "1983-09-26 00:00:00",
-    "max": "2026-11-18 00:00:00"
+    "max": "2026-11-24 00:00:00"
   },
-  "lastFetched": "2026-11-24T17:11:51.675Z",
-  "sourceFileName": "AIID_Excel_Export-20261123.xlsx",
+  "lastFetched": "2026-12-02T01:38:27.559Z",
+  "sourceFileName": "AIID_Excel_Export-20261130.xlsx",
   "coverage": {
-    "riskDomain": 81.7,
-    "responsibleEntity": 81.7,
-    "intent": 81.7,
-    "timing": 81.7,
-    "locationRegion": 10.9,
-    "autonomyLevel": 10.9
+    "riskDomain": 81.1,
+    "responsibleEntity": 81.1,
+    "intent": 81.1,
+    "timing": 81.1,
+    "locationRegion": 10.8,
+    "autonomyLevel": 10.8
   }
 }
