@@ -1,115 +1,198 @@
 {
-  "generatedAt": "2026-12-02T01:38:27.664Z",
-  "previousSnapshotDate": "2026-11-24T17:11:51.675Z",
-  "currentSnapshotDate": "2026-12-02T01:38:27.559Z",
+  "generatedAt": "2026-12-08T17:52:17.819Z",
+  "previousSnapshotDate": "2026-12-02T01:38:27.559Z",
+  "currentSnapshotDate": "2026-12-08T17:52:17.710Z",
   "newIncidents": [
     {
-      "id": "1846",
-      "title": "Credentials Saved by Anthropic's Claude Code AI Coding Assistant Reportedly Appeared in Public Repositories",
-      "date": "2026-11-02 00:00:00",
-      "deployer": "Software Developers, Claude Code Users, Chatbot Users, Ai Coding Assistant Users, Ai Agent System Deployers",
-      "riskDomain": null,
-      "reportCount": "3"
-    },
-    {
-      "id": "1847",
-      "title": "EU Commission Reportedly Targeted in Cyberattack Involving AI Tool ARTEX",
-      "date": "2026-10-22 00:00:00",
-      "deployer": "Threat Actors, Hackers, Cybercriminals, Ai Agent System Deployers, Agentic Threat Actors",
-      "riskDomain": null,
-      "reportCount": "3"
-    },
-    {
-      "id": "1848",
-      "title": "Dayton Children's Hospital in Ohio Allegedly Disclosed AI Scribe Recordings of Pediatric Visits Without Consent",
-      "date": "2026-11-20 00:00:00",
-      "deployer": "Medical Personnel, Hospitals, Healthcare Institutions, Dayton Children'S Hospital",
-      "riskDomain": null,
-      "reportCount": "3"
-    },
-    {
-      "id": "1849",
-      "title": "Ford Electrician in Louisville, Kentucky, Reportedly Fired After an Alleged AI Theft Alert at a Self-Checkout Kiosk",
-      "date": "2026-05-16 00:00:00",
-      "deployer": "Self Checkout System Operators, Ford Motor Company, Employers, Companies, Aramark",
-      "riskDomain": null,
-      "reportCount": "3"
-    },
-    {
-      "id": "1850",
-      "title": "Meta's AI Assistant Muse Reportedly Accessed an Employee's Private Message on the Signal Messaging App",
-      "date": "2026-11-18 00:00:00",
-      "deployer": "Meta, Ai Agent System Users, Ai Agent System Deployers",
-      "riskDomain": null,
-      "reportCount": "4"
-    },
-    {
-      "id": "1851",
-      "title": "Amazon's Autonomous Delivery Drone Reportedly Struck a Cable and Damaged a Garage in Huntington Woods, Michigan",
-      "date": "2026-11-20 00:00:00",
-      "deployer": "Autonomous Delivery Drone Operators, Amazon",
-      "riskDomain": null,
-      "reportCount": "4"
-    },
-    {
-      "id": "1852",
-      "title": "AI Coding Agent Reportedly Exposed a Credential Used to Download Stored Customer Prompts at Model Host Together AI",
+      "id": "1858",
+      "title": "Purportedly AI-Generated Videos Are Alleged to Have Falsely Linked Georgian Blogger Tornike Razmadze to Drug Dealing",
       "date": "2026-11-21 00:00:00",
-      "deployer": "Together Ai, Ai Agent System Deployers",
-      "riskDomain": null,
+      "deployer": "Politikani (Facebook page), DaDash Pirveli (TikTok account), Information manipulation actors, Synthetic media creators, Deepfake creators",
+      "riskDomain": "Malicious Actors & Misuse",
       "reportCount": "4"
     },
     {
-      "id": "1853",
-      "title": "Driverless Waymo Taxi Reportedly Stopped on Trolley Tracks and Backed Through a Crossing Gate in San Diego, California",
-      "date": "2026-11-16 00:00:00",
-      "deployer": "Waymo, Robotaxi Operators, Automated Driving System Deployers",
-      "riskDomain": null,
+      "id": "1859",
+      "title": "Adelphi University in New York Reportedly Disciplined a Student After Turnitin's AI Detector Flagged His Essay",
+      "date": "2024-11-20 00:00:00",
+      "deployer": "Universities, Professors, Institutions of higher education, Adelphi University, Micah Oelze",
+      "riskDomain": "Discrimination and Toxicity",
+      "reportCount": "7"
+    },
+    {
+      "id": "1860",
+      "title": "FDA Cited Michigan Drugmaker for Unreviewed AI-Written Records and Shipping Drugs Without Process Validation",
+      "date": "2025-10-28 00:00:00",
+      "deployer": "Purolea Cosmetics Lab, Pharmaceutical manufacturers, AI agent system deployers",
+      "riskDomain": "Human-Computer Interaction",
+      "reportCount": "7"
+    },
+    {
+      "id": "1861",
+      "title": "Purportedly AI-Driven Phishing Campaign Reportedly Compromised Georgetown University Accounts in Washington, D.C.",
+      "date": "2026-12-02 00:00:00",
+      "deployer": "Unidentified operators of the Georgetown University phishing campaign, Threat actors, Phishers, Cybercriminals",
+      "riskDomain": "Malicious Actors & Misuse",
+      "reportCount": "2"
+    },
+    {
+      "id": "1862",
+      "title": "Purported Deepfake Investment Video Reportedly Cost a Retiree in Salzburg State, Austria, €60,000",
+      "date": "2026-12-02 00:00:00",
+      "deployer": "Unidentified operators of the Flachgau deepfake investment scam, Scammers, Cybercriminals, Synthetic media creators, Deepfake creators, Investment scam operators",
+      "riskDomain": "Malicious Actors & Misuse",
+      "reportCount": "3"
+    },
+    {
+      "id": "1863",
+      "title": "Police Reportedly Detained a Filmmaker After a Purported Facial Recognition Mismatch in Odintsovo, Russia",
+      "date": "2021-10-18 00:00:00",
+      "deployer": "Police departments in Russia, Police departments, Moscow police, Law enforcement, Facial recognition system deployers",
+      "riskDomain": "AI system safety, failures, and limitations",
+      "reportCount": "4"
+    },
+    {
+      "id": "1864",
+      "title": "Police Reported to Have Wrongfully Arrested a Bricklayer in Piauí, Brazil, After a Facial Recognition Search",
+      "date": "2020-10-07 00:00:00",
+      "deployer": "Police departments in Brazil, Police departments, Law enforcement, Federal District Identification Institute (Brazil), Facial recognition system deployers, Civil Police of Brazil's Federal District",
+      "riskDomain": "Discrimination and Toxicity",
       "reportCount": "6"
     },
     {
-      "id": "1854",
-      "title": "European Court of Human Rights Reportedly Barred Romanian Lawyer for Two Years After Purportedly AI-Assisted Submissions Cited Nonexistent Cases",
-      "date": "2026-11-13 00:00:00",
-      "deployer": "Lawyers, Legal Professionals",
-      "riskDomain": null,
-      "reportCount": "3"
+      "id": "1865",
+      "title": "TikTok Account Allegedly Used AI to Imitate Japanese Voice Actor Kenjiro Tsuda",
+      "date": "2024-07-01 00:00:00",
+      "deployer": "八海 (TikTok account), Synthetic media creators, Deepfake creators, TikTok content creators",
+      "riskDomain": "Socioeconomic & Environmental Harms",
+      "reportCount": "13"
     },
     {
-      "id": "1855",
-      "title": "Port St. Lucie, Florida, Man Reportedly Used AI-Cloned Voice of Streamer N3ON in $260,000 Cryptocurrency Fraud",
-      "date": "2026-04-09 00:00:00",
-      "deployer": "Voice Cloning Impersonation Scammers, Synthetic Media Creators, Scammers, Deepfake Creators, David Anthony Sanchez, Cybercriminals, Cryptocurrency Scammers",
-      "riskDomain": null,
-      "reportCount": "3"
-    },
-    {
-      "id": "1856",
-      "title": "AI Security-Testing Tool ARTEX Suspected in Breach of U.S. Intelligence Agencies' Unclassified Network",
-      "date": "2026-11-24 00:00:00",
-      "deployer": "Threat Actors, Agentic Threat Actors",
-      "riskDomain": null,
-      "reportCount": "3"
-    },
-    {
-      "id": "1857",
-      "title": "Massachusetts Reportedly Revoked a Driver's License After a False Facial Recognition Flag",
-      "date": "2011-04-01 00:00:00",
-      "deployer": "Massachusetts Registry Of Motor Vehicles, Governments, Government Agencies Using Biometrics, Government Agencies",
-      "riskDomain": null,
+      "id": "1866",
+      "title": "HP Webcam Reportedly Failed to Track a Black User's Face in Waller, Texas",
+      "date": "2009-12-10 00:00:00",
+      "deployer": "Hewlett-Packard Company",
+      "riskDomain": "Discrimination and Toxicity",
       "reportCount": "8"
+    },
+    {
+      "id": "1867",
+      "title": "Character.ai Chatbot Service Reported to Have Inadequately Protected Minors' Data in Italy, Regulator Found",
+      "date": "2024-04-08 00:00:00",
+      "deployer": "Character.ai, Chatbot developers",
+      "riskDomain": "Privacy & Security",
+      "reportCount": "6"
+    },
+    {
+      "id": "1868",
+      "title": "Suspected AI-Assisted Hack of U.S. SAT Administrator College Board Reportedly Exposed Account Data and Disrupted Financial Aid Applications",
+      "date": "2026-11-26 00:00:00",
+      "deployer": "Threat actors, Agentic threat actors, AI agent system deployers",
+      "riskDomain": "Malicious Actors & Misuse",
+      "reportCount": "9"
+    },
+    {
+      "id": "1869",
+      "title": "Purportedly AI-Generated Video Reportedly Impersonated a Dominican Newspaper Director to Promote a Suspected Investment Scam",
+      "date": "2026-12-02 00:00:00",
+      "deployer": "Scammers impersonating Persio Maldonado Sánchez, Scammers, Cybercriminals, Synthetic media creators, Deepfake creators, Impersonation scammers, Investment scam operators",
+      "riskDomain": "Malicious Actors & Misuse",
+      "reportCount": "6"
+    },
+    {
+      "id": "1870",
+      "title": "PolyBuzz AI Companion App Allegedly Exposed a Nine-Year-Old to Sexual and Violent Chats in Los Angeles County, California",
+      "date": "2026-06-22 00:00:00",
+      "deployer": "Google, Cloud Whale Interactive Technology LLC, Chatbot developers",
+      "riskDomain": "Discrimination and Toxicity",
+      "reportCount": "5"
+    },
+    {
+      "id": "1871",
+      "title": "Food Delivery Platform DoorDash Reported a Purportedly AI-Assisted Data Breach Affecting Users in Four Countries",
+      "date": "2026-10-22 00:00:00",
+      "deployer": "Threat actors, Cybercriminals",
+      "riskDomain": "Malicious Actors & Misuse",
+      "reportCount": "8"
+    },
+    {
+      "id": "1872",
+      "title": "Purportedly AI-Generated Video Ads Allegedly Impersonated a Preacher and Physicians to Sell Unapproved Medicines in Bangladesh",
+      "date": "2025-02-15 00:00:00",
+      "deployer": "Deepfake creators, Scammers, Cybercriminals, Impersonation scammers, Scammers impersonating religious figures, Voice cloning impersonation scammers, Bangladesh deepfake medicine scam operators, Synthetic media creators",
+      "riskDomain": "Malicious Actors & Misuse",
+      "reportCount": "3"
+    },
+    {
+      "id": "1873",
+      "title": "Virginia IT Firm's Purportedly AI-Generated Job Ads Allegedly Excluded Protected U.S. Workers",
+      "date": "2025-12-01 00:00:00",
+      "deployer": "Elegant Enterprise-Wide Solutions Inc., Recruitment teams, Companies",
+      "riskDomain": "Discrimination and Toxicity",
+      "reportCount": "5"
+    },
+    {
+      "id": "1874",
+      "title": "Driverless Waymo Taxi Reportedly Entered a Closed Crash Scene in Phoenix, Arizona",
+      "date": "2026-11-20 00:00:00",
+      "deployer": "Waymo, Robotaxi operators, Automated driving system deployers",
+      "riskDomain": "AI system safety, failures, and limitations",
+      "reportCount": "2"
+    },
+    {
+      "id": "1875",
+      "title": "U.S. Justice Department Reportedly Found Its Attorney Uploaded Confidential Records to a Public AI Platform",
+      "date": "2026-11-17 00:00:00",
+      "deployer": "United States Department of Justice, Lawyers, Legal professionals",
+      "riskDomain": "Privacy & Security",
+      "reportCount": "6"
+    },
+    {
+      "id": "1876",
+      "title": "Facebook Pages Reportedly Impersonating a Governor in Mozambique Allegedly Used AI-Generated Images for a Fake Motorcycle Giveaway",
+      "date": "2026-11-09 00:00:00",
+      "deployer": "Scammers impersonating Alfeu Constantino Cuna, Scammers, Impersonation scammers, Cybercriminals, Synthetic media creators, Deepfake creators",
+      "riskDomain": "Malicious Actors & Misuse",
+      "reportCount": "2"
+    },
+    {
+      "id": "1877",
+      "title": "Videos of a Purported Guardsman, Which the National Guard Identified as AI-Generated, Appeared to Mislead Viewers During Los Angeles Protests",
+      "date": "2025-06-09 00:00:00",
+      "deployer": "TikTok users, TikTok user @maybenotquitereal, TikTok content creators, Synthetic media creators, Deepfake creators",
+      "riskDomain": null,
+      "reportCount": "4"
+    },
+    {
+      "id": "1878",
+      "title": "Two Uncrewed Boats Reportedly Collided During a U.S. Navy Autonomy Test off California",
+      "date": "2025-08-20 00:00:00",
+      "deployer": "United States Navy, Military autonomous systems operators",
+      "riskDomain": null,
+      "reportCount": "3"
+    },
+    {
+      "id": "1879",
+      "title": "Data Breach Exposed Traveler Photos from a U.S. Border Facial Recognition Pilot in Texas",
+      "date": "2019-05-13 00:00:00",
+      "deployer": "United States Government, United States Customs and Border Protection, Governments, Government agencies using biometrics, Government agencies",
+      "riskDomain": null,
+      "reportCount": "2"
+    },
+    {
+      "id": "1880",
+      "title": "Police Linked a Purportedly AI-Generated ID to a Fraud Scheme That Led to Three Court Summonses for a Woman in Melilla, Spain",
+      "date": "2026-12-03 00:00:00",
+      "deployer": "Synthetic media creators, Scammers, Cybercriminals",
+      "riskDomain": null,
+      "reportCount": "3"
     }
   ],
   "updatedIncidents": [
     {
-      "id": "1754",
-      "title": "California Health System Allegedly Used an AI Medical Scribe to Record Patients Without Consent",
-      "dateModified": "2026-11-28 16:42:59"
-    },
-    {
-      "id": "1833",
-      "title": "Pennsylvania Health System Allegedly Recorded Patient Visits with Abridge AI Scribe Without Informed Consent",
-      "dateModified": "2026-11-28 16:42:13"
+      "id": "1561",
+      "title": "U.S. Navy Unmanned Vessel Reportedly Capsized Support Boat After Receiving Inadvertent Command",
+      "dateModified": "2026-12-06 21:54:25"
     }
   ]
 }
